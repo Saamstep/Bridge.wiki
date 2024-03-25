@@ -30,11 +30,12 @@ An LED beam corresponds to one vertical column of LED lights in the daisy chain.
 ```c
 void spi32(unsigned int c);
 ```
-Sends data using the SPI protocol 
+Sends data using the SPI protocol. 
 
 ```c
 void sendData(unsigned int *ledArray);
 ```
+
 
 ```c
 void clearStrip(void);
