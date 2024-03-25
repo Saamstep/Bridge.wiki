@@ -47,7 +47,7 @@ Sends data to each individual LED using the ledArray array of unsigned ints.
 void clearStrip(void);
 ```
 Turns all LED lights off.
-#### Calls
+Calls
 - `sendData(unsigned int *ledArray)`
 
 ***
