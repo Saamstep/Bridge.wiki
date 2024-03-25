@@ -6,7 +6,7 @@
 5. Modify the `beamBuffer` array as described in the following section.
 
 ## Beam Buffer Configuration
-- Each struct represents one beam of LEDs. They have 3 predefined value as listed in the structs declaration.
+- Each struct represents one beam of LEDs. They have 3 membersw as listed in the structs declaration.
 ```c
 // led.h
 typedef struct ledBeam {
