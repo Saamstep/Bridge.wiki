@@ -33,7 +33,7 @@ void spi32(unsigned int c);
 Sends data using the SPI protocol. 
 
 **Calls**
-`HAL_GPIO_WritePin(SDO_GPIO_Port, SDO_Pin, pin);`
+- `HAL_GPIO_WritePin(SDO_GPIO_Port, SDO_Pin, pin);`
 ***
 
 ```c
