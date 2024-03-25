@@ -11,7 +11,6 @@ LED control code is low-level C logic to be able to easily control each LED sege
 # Functions
 ```c
 void spi32(unsigned int c);```
-
 ```c
 void sendData(unsigned int *ledArray);```
 ```c
