@@ -38,7 +38,7 @@ Sends data using the SPI protocol.
 void sendData(unsigned int *ledArray);
 ```
 Sends data to each individual LED using the ledArray array of unsigned ints. 
-#### Calls
+##### Calls
 - `spi(unsigned int c)`
 
 ***
