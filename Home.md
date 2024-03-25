@@ -1,4 +1,4 @@
-# Welcome to The Bridge:tm: wiki!
+# Welcome to `The Bridge` wiki!
 
 ## About
-The Bridge project is an endeavor to showcase our abilities as student Electrical and Computer engineering students.
+The Bridge Project is an endeavor to showcase our abilities as student Electrical and Computer engineering students.
