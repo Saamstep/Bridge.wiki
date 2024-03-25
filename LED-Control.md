@@ -1,7 +1,7 @@
 # Description
 LED control code is low-level C logic to be able to easily control each LED segement.
 
-# Dependencies
+# File Structure
 | File         | Functionality     |
 |--------------|-------------------|
 | led.c        | LED Control function definitions and bridge beam configuration             |
