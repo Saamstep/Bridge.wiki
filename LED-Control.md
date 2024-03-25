@@ -35,32 +35,51 @@ Sends data using the SPI protocol.
 ```c
 void sendData(unsigned int *ledArray);
 ```
-
+Sends data to each individual LED using the ledArray array of unsigned ints. 
+### Calls
+- `spi(unsigned int c)`
 
 ```c
 void clearStrip(void);
 ```
+Turns all LED lights off.
+### Calls
+- `sendData(unsigned int *ledArray)`
 
 ```c
 void idle(void);
 ```
+Idle animation for LED strips.
+### Calls
+- `sendData(unsigned int *ledArray)`
 
 ```c
 void seeFrames(void);
 ```
+Visualize each beam to confirm correct configuration. Unused LEDs (if any) will show up BLUE.
+### Calls
+- `sendData(unsigned int *ledArray)`
 
 ```c
 int getFrameValue(ledBeam beam, float percentage);
 ```
+Returns the number of LEDs to enable for a specific beam based on a passed in percentage value. 
 
 ```c
 int getColor(ledBeam beam);
 ```
+Sets the specific color based on number of LEDs to enable / intensity.
 
 ```c
 void setFrames(float data[BRIDGE_BEAMS_NUM]);
 ```
+Change ledEnabled in the beamBuffer data structure to the right number of LEDs to turn on for each beam. 
+### Calls:
+- `getFrameValue()`
 
 ```c
 void writeFrames(void);
 ```
+### Calls
+- `clearStrip()`
+- `sendData(unsigned int *ledArray)`
