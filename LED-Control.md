@@ -24,7 +24,7 @@ An LED beam corresponds to one vertical column of LED lights in the daisy chain.
 |------------|------|---------|
 | ledCount   | int  | Total number of LEDs in the beam |
 | ledEnabled | int  | Internal use, keeps track of number of LEDs to light up of the total strip |
-| reverse.   | Tells the logic to reverse the direction of the segement in the daisy chain sequence |
+| reverse   | bool  | Tells the logic to reverse the direction of the segement in the daisy chain sequence |
 
 # Functions
 ```c
