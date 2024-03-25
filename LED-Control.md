@@ -11,11 +11,20 @@ LED control code is low-level C logic to be able to easily control each LED sege
 # Functions
 ```c
 void spi32(unsigned int c);```
-void sendData(unsigned int *ledArray);
-void clearStrip(void);
-void idle(void);
-void seeFrames(void);
-int getFrameValue(ledBeam beam, float percentage);
-int getColor(ledBeam beam);
-void setFrames(float data[BRIDGE_BEAMS_NUM]);
-void writeFrames(void);
+
+```c
+void sendData(unsigned int *ledArray);```
+```c
+void clearStrip(void);```
+```c
+void idle(void);```
+```c
+void seeFrames(void);```
+```c
+int getFrameValue(ledBeam beam, float percentage);```
+```c
+int getColor(ledBeam beam);```
+```c
+void setFrames(float data[BRIDGE_BEAMS_NUM]);```
+```c
+void writeFrames(void);```
