@@ -9,7 +9,7 @@ LED control code is low-level C logic to be able to easily control each LED sege
 | colors.h     | Color and brightness values         |
 
 # Protocol Overview
-We are using SPI to control the addressable LED strips. To learn more about the LED strips used visit the Hardware Components page.
+We are using SPI to control the addressable LED strips. To learn more about the LED strips used visit the [Hardware Components](hardware-components#control) page.
 
 # Data Structures
 ```c
