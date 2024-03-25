@@ -31,7 +31,8 @@ An LED beam corresponds to one vertical column of LED lights in the daisy chain.
 void spi32(unsigned int c);
 ```
 Sends data using the SPI protocol. 
-Calls
+
+**Calls**
 `HAL_GPIO_WritePin(SDO_GPIO_Port, SDO_Pin, pin);`
 ***
 
@@ -39,7 +40,8 @@ Calls
 void sendData(unsigned int *ledArray);
 ```
 Sends data to each individual LED using the ledArray array of unsigned ints. 
-##### Calls
+
+**Calls**
 - `spi(unsigned int c)`
 
 ***
@@ -48,7 +50,8 @@ Sends data to each individual LED using the ledArray array of unsigned ints.
 void clearStrip(void);
 ```
 Turns all LED lights off.
-Calls
+
+**Calls**
 - `sendData(unsigned int *ledArray)`
 
 ***
@@ -57,7 +60,8 @@ Calls
 void idle(void);
 ```
 Idle animation for LED strips.
-#### Calls
+
+**Calls**
 - `sendData(unsigned int *ledArray)`
 
 ***
@@ -66,7 +70,8 @@ Idle animation for LED strips.
 void seeFrames(void);
 ```
 Visualize each beam to confirm correct configuration. Unused LEDs (if any) will show up BLUE.
-#### Calls
+
+**Calls**
 - `sendData(unsigned int *ledArray)`
 
 ***
@@ -89,7 +94,8 @@ Sets the specific color based on number of LEDs to enable / intensity.
 void setFrames(float data[BRIDGE_BEAMS_NUM]);
 ```
 Change ledEnabled in the beamBuffer data structure to the right number of LEDs to turn on for each beam. 
-#### Calls
+
+**Calls**
 - `getFrameValue()`
 
 ***
@@ -97,6 +103,7 @@ Change ledEnabled in the beamBuffer data structure to the right number of LEDs t
 ```c
 void writeFrames(void);
 ```
-#### Calls
+
+**Calls**
 - `clearStrip()`
 - `sendData(unsigned int *ledArray)`
