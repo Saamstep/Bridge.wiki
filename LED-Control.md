@@ -9,7 +9,7 @@ LED control code is low-level C logic to be able to easily control each LED sege
 | colors.h     | Color and brightness values         |
 
 # Functions
-```void spi32(unsigned int c);```
+```c void spi32(unsigned int c);```
 void sendData(unsigned int *ledArray);
 void clearStrip(void);
 void idle(void);
