@@ -18,6 +18,6 @@ typedef struct ledBeam {
 extern ledBeam beamBuffer[BRIDGE_BEAMS_NUM];
 ```
 - You will have `BRIDGE_BEAMS_NUM` total structs within the `beamBuffer` array.
-- Each set of braces {} initializes one element of the array with values for the ledCount, ledEnabled, and reverse members. See more about the meaning of these values in [LED Control](/led-control#data-structures) page.
+- Each set of braces {} initializes one element of the array with values for the ledCount, ledEnabled, and reverse members. See more about the meaning of these values in [LED Control](led-control#data-structures) page.
 - Always initialize ledEnabled as 0.
 - If LED strips are daisy chained, the value of `reverse` should alternate.
