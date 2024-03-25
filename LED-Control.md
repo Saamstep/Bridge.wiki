@@ -96,6 +96,6 @@ Change ledEnabled in the beamBuffer data structure to the right number of LEDs t
 ```c
 void writeFrames(void);
 ```
-### Calls
+#### Calls
 - `clearStrip()`
 - `sendData(unsigned int *ledArray)`
