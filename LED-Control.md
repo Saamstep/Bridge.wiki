@@ -26,6 +26,9 @@ An LED beam corresponds to one vertical column of LED lights in the daisy chain.
 | ledEnabled | int  | Internal use, keeps track of number of LEDs to light up of the total strip |
 | reverse    | bool  | Tells the logic to reverse the direction of the segement in the daisy chain sequence |
 
+# Color
+@TODO
+
 # Functions
 ```c
 void spi32(unsigned int c);
@@ -77,9 +80,9 @@ Visualize each beam to confirm correct configuration. Unused LEDs (if any) will 
 ***
 
 ```c
-int getFrameValue(ledBeam beam, float percentage);
+int getFrameValue(ledBeam beam, float db);
 ```
-Returns the number of LEDs to enable for a specific beam based on a passed in percentage value. 
+Returns the number of LEDs to enable for a specific beam based on the decibel value 
 
 ***
 
@@ -94,6 +97,7 @@ Sets the specific color based on number of LEDs to enable / intensity.
 int getColorMulti(ledBeam beam, int ledNum)
 ```
 Sets the color based on the current LED index in the beam with the option of four colors as shown below.
+
 GREEN --> YELLOW --> ORANGE --> RED
 
 ***
