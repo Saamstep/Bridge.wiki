@@ -91,6 +91,14 @@ Sets the specific color based on number of LEDs to enable / intensity.
 ***
 
 ```c
+int getColorMulti(ledBeam beam, int ledNum)
+```
+Sets the color based on the current LED index in the beam with the option of four colors as shown below.
+GREEN --> YELLOW --> ORANGE --> RED
+
+***
+
+```c
 void setFrames(float data[BRIDGE_BEAMS_NUM]);
 ```
 Change ledEnabled in the beamBuffer data structure to the right number of LEDs to turn on for each beam. 
