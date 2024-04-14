@@ -1,6 +1,7 @@
 **Overview**
 * [Home](https://github.com/Saamstep/Bridge/wiki)
 * [Hardware Components](Hardware-Components)
+* [FAQ](FAQ)
 
 ***
 
@@ -13,4 +14,3 @@
 **Technical Details**
 * [LED Control](LED-Control)
 * [Audio Processing](Audio-Processing)
-* [FAQ](FAQ)
