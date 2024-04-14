@@ -13,3 +13,4 @@
 **Technical Details**
 * [LED Control](LED-Control)
 * [Audio Processing](Audio-Processing)
+* [FAQ](FAQ)
