@@ -10,7 +10,6 @@ The project emphasizes our skills in
 * Laser cutter usage
 * Power Electronics
 * System integration (HW & SW)
-* 
 
 ## Credits
 - **Wav Player:** [MYaqoobEmbedded](https://github.com/MYaqoobEmbedded/STM32-Tutorials/tree/master/Tutorial%2043%20-%20WAV%20Player)
