@@ -18,5 +18,5 @@
 ## Why did you only light up one side of the bridge?
 > People passing by cannot see the other side when you are tabling for the ECEN department.
 
-## How do the textfiles get made
+## How do the textfiles get created?
 > See: [Audio Processing](Audio-Processing)
