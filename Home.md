@@ -14,3 +14,6 @@ The project emphasizes our skills in
 - **DSP Research:** MATLAB
 - **IDE:** Keil uVision 5
 - **Board Configurator:** STM32CubeMX
+
+## Contributors
+- 
